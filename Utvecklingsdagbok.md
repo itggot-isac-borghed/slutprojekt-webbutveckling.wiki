@@ -1,5 +1,7 @@
-# Vad har jag gjort idag?
+# 2018-04-20
 
-# Vad var svårt/vad har jag lärt mig?
+## Vad har jag gjort idag?
 
-# Vad ska jag göra nästa gång?
+## Vad var svårt/vad har jag lärt mig?
+
+## Vad ska jag göra nästa gång?
