@@ -1,3 +1,20 @@
+# 2018-04-27
+
+## Vad har jag gjort idag?
+
+* Satt upp spritesheet.
+* Lagt upp ett bildgalleri.
+* Börjat redigera bilar.
+
+## Vad var svårt/vad har jag lärt mig?
+
+* Jag har lärt mig hur man använder perspektive warp i PS.
+
+## Vad ska jag göra nästa gång?
+
+* Centrera bilder i bildgallerit.
+
+
 # 2018-04-20
 
 ## Vad har jag gjort idag?
