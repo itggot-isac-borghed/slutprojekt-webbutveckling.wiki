@@ -1,3 +1,22 @@
+# 2018-05-04
+
+## Vad har jag gjort idag?
+
+* Centrerat bilder i bildgalleriet.
+* Redigerat färdigt alla bilbilder.
+* Lagt till sidor för information om kakhjul.
+
+
+## Vad var svårt/vad har jag lärt mig?
+
+* Jag har lärt mig hur man centrerar element i gridsystem.
+
+## Vad ska jag göra nästa gång?
+
+* Börja arbete på en inloggningssida.
+* Lägga till information till footern.
+* Lägga till en rubrik till startsidan.
+
 # 2018-04-27
 
 ## Vad har jag gjort idag?
