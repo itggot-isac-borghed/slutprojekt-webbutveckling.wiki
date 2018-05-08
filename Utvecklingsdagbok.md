@@ -1,3 +1,20 @@
+# 2018-05-08
+
+## Vad har jag gjort idag?
+
+* Lagt till länk till inloggningssida i headern.
+* Lagt till rubriktext till bildgalleriet.
+* Gjort en funktionell version till inloggningssidan.
+
+## Vad var svårt/vad har jag lärt mig?
+
+* Lärt mig mer om hur man anger positioner till element i css.
+
+## Vad ska jag göra nästa gång?
+
+* Jobba med den visuella designen till sidan, snygga till den. Jag är typ färdig med den tekniska delen nu.
+
+
 # 2018-05-04
 
 ## Vad har jag gjort idag?
@@ -16,6 +33,7 @@
 * Börja arbete på en inloggningssida.
 * Lägga till information till footern.
 * Lägga till en rubrik till startsidan.
+
 
 # 2018-04-27
 
