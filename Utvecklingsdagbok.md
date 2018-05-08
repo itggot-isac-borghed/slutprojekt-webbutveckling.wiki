@@ -13,6 +13,7 @@
 ## Vad ska jag göra nästa gång?
 
 * Jobba med den visuella designen till sidan, snygga till den. Jag är typ färdig med den tekniska delen nu.
+* Ändra storleken på bilbilderna på mobilversionen av informationssidan till hjul.
 
 
 # 2018-05-04
