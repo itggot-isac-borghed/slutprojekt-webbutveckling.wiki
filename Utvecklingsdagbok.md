@@ -1,3 +1,20 @@
+# 2018-05-18
+
+## Vad har jag gjort idag?
+
+* Ändrat  bildstorlekarna på mobilversionen av sidan.
+* Börjat arbeta med textformatering i CSS.
+* Fixat menyikonen i headern.
+
+## Vad var svårt/vad har jag lärt mig?
+
+* Det var lite klumpigt att fixa ikonen till menyn men jag lyckades.
+
+## Vad ska jag göra nästa gång?
+
+* Göra färdigt textformateringen.
+
+
 # 2018-05-08
 
 ## Vad har jag gjort idag?
