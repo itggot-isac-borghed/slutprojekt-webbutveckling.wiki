@@ -1,3 +1,19 @@
+# 2018-05-25
+
+## Vad har jag gjord idag?
+
+* Lagt till bakgrund till inloggningssidan.
+* Formaterat text (lagt till hover och text-dekoration i css)
+
+## Vad var svårt/vad har jag lärt mig?
+
+* Det var lite svårt att lägga till en bakgrundsfärg på inloggningssidan som inte täckte allt.
+
+## Vad kan förbättras?
+
+* Jag hade kunnat använda mig av ännu fler bilder i min bildhantering för att göra den mer avancerad men det var något som jag kom på sent och inte orkade ändra på hela sidan.
+
+
 # 2018-05-18
 
 ## Vad har jag gjort idag?
